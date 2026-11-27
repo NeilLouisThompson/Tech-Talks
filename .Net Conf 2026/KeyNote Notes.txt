@@ -1,0 +1,54 @@
+Here's a speaker note for each of your 17 slides. At about 35 seconds each, the whole thing runs close to 10 minutes.
+
+1. **Welcome to .NET Conf 2026 – Five eras, one platform**
+   Welcome, everyone. Today we look at how .NET has carried us through five big shifts in computing, and what .NET 11 brings next.
+
+2. **Thank you to our sponsors – Cape Town**
+   A big thank you to Accso, OfferZen, BBD and Microsoft, and to the Cape Town .NET user group for making today possible.
+
+3. **Build any app with the tools and libraries you love**
+   One runtime lets you build games, mobile, cloud, agents, web, desktop and IoT, on Windows, Linux or macOS, with Azure, NuGet, Aspire, Visual Studio and GitHub.
+
+4. **Microsoft builds with .NET**
+   It isn't just us telling you it works. Copilot, Teams, Bing, Azure, Xbox, Exchange Online and Intune all run on .NET at massive scale.
+
+5. **Five eras, one platform**
+   The eras run from Windows in 2002 (CLR, C#, VB.NET), through web (ASP.NET MVC, open-source JS) and mobile (Xamarin to .NET MAUI), to cloud (the .NET Core reboot, Linux, containers, performance as a feature), and now AI, which is changing how we build software.
+
+6. **What's next for .NET?**
+   This year brought more change to software development than any before it. So what's next? .NET is durable: it has handled every shift of the past 25 years and is moving forward again.
+
+7. **Announcing .NET 11**
+   .NET 11 is released and rolling out now. Grab it from get.dot.net and follow along.
+
+8. **C# 15 – Cleaner, safer, faster**
+   C# 15 is about clarity and safety, which help whether a human or an AI agent is writing the code.
+
+9. **C# 15 feature overview**
+   The big one is union types (`union Pet(Dog, Cat)`): real type safety and exhaustive switches with no catch-all. Alongside them come closed hierarchies, collection arguments like `with(comparer)`, labeled break and continue, extension indexers, and a memory-safety preview.
+
+10. **The CLI – Usage goes to 11**
+    CLI usage has roughly tripled in the past year, so it has to be fast and cover everything both humans and agents need.
+
+11. **Beyond a single file**
+    File-based apps grew up: `#:include` other files, and `dotnet package add`, `reference add` and `format` all work now. They're close to parity with full projects.
+
+12. **More CLI goodness**
+    `dotnet watch` survives app crashes, and `dotnet run` prompts you to pick a target framework or MAUI device. Container publish works natively with WSLC and macOS runtimes, the SDK download is smaller, and `dotnetup` is a new install manager. The CLI itself is now native AOT, and the opt-in `-mt` multi-threaded build speeds up cold and warm builds.
+
+13. **The Runtime – Cheaper async. Safer code.**
+    The runtime and C# teams built two features together: faster async and safer code.
+
+14. **Runtime async is cheaper**
+    Turn on `runtime-async=on` and your code stays the same, but the compiler stops generating state machines. You get near-synchronous performance and zero allocations when calls complete synchronously. It's opt-in in 11 and expected to be the default in 12.
+
+15. **~70% of vulnerabilities are memory safety issues**
+    About 70% of the vulnerabilities Microsoft assigns a CVE each year come from memory safety issues. That's why security stays the team's top priority.
+
+16. **Making C# code safer**
+    Memory Safety v2 is in preview in .NET 11 and planned to be generally available in 12. Turn it on with `LangVersion` preview and `MemorySafetyRulesVersion` 2. `AllowUnsafeBlocks` stays false by default.
+
+17. **C# adopts the Rust / Swift unsafe-contract model**
+    It's the same model and nearly the same syntax as Rust and Swift: safe code on the outside, unsafe calls clearly marked inside. C# is the strictest of the three, with errors rather than warnings and unsafe code off by default.
+
+**Timing tip:** Slides 2, 4, 6, 7, 10 and 13 are quick transitions of about 15–20 seconds each. Spend the time you save on slides 5, 9, 12 and 14, which carry the most content.
